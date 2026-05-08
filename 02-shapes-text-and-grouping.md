@@ -52,8 +52,10 @@ Build a static button on the `Home Screen` frame:
 - [ ] In the Layers panel, rename it to **`Button`**.
 - [ ] Give it a fill: in the right panel, click the colored swatch next
       to **Fill** and pick something — say `#4F46E5` (a blue-purple).
-- [ ] Set corner radius to `8` (right panel, top section, the tiny
-      rounded-corner icon next to W/H).
+- [ ] Set corner radius to `8` — in the right panel's **Appearance**
+      section, the rounded-corner icon (you can also independently set
+      each of the four corners by clicking the small per-corner icon
+      next to it).
 - [ ] Press **T**, click inside the `Button` frame, type **`Click me`**.
 - [ ] In the right panel under **Text**, set fill to white, font weight
       to **Medium** or **Semi Bold**, size around 16.

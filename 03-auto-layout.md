@@ -58,7 +58,18 @@ You'll use these constantly. Internalize them.
 
 - [ ] On the `Home Screen` frame, press **Shift + A** to add auto layout
       to it (yes, frames-of-frames work).
-- [ ] Direction: **vertical**, padding `24`, gap `16`.
+- [ ] Direction: **vertical**, padding `24` vertical / `24` horizontal
+      (both fields in the two-input padding control), gap `16`.
+- [ ] **Try the "individual padding" toggle** in the auto-layout panel
+      (a small icon in the corner of the padding control). The default
+      view shows **two** inputs — vertical (top + bottom) and horizontal
+      (left + right). Toggle it on → the control expands to **four**
+      inputs so you can set top, right, bottom, left independently
+      (e.g. `top: 48` for a status bar, `bottom: 24` for the home
+      indicator). Toggle it off → it collapses back to **two**, and any
+      asymmetry is lost (top and bottom both pick up whatever value is
+      now in the vertical field). Useful when a frame's padding
+      genuinely isn't symmetric (almost every real screen).
 - [ ] Drag your `Button` to the top of the children list (Layers panel).
 - [ ] Press **Shift + A** with `Home Screen` selected, then **R** and
       drag a 200×60 rectangle inside it. Notice it lands neatly under

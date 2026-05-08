@@ -38,14 +38,26 @@ Variants are one of four component property types. The others:
 
 [Component properties docs](https://help.figma.com/hc/en-us/articles/5579474826519-Explore-component-properties)
 
-## 3. Prototyping (a 30-minute exercise on its own)
+## 3. Deeper prototyping
 
-The **Prototype** tab (top-right toolbar toggle) lets you wire up
-interactions: tap → go to next frame, scroll, hover states, smart
-animate. Useful for usability testing and stakeholder demos. Not
-production code, but a good thinking tool.
+Chapter 09 covered the basics — `On click → Navigate to`, hover
+variants, the `Back` action, Smart animate. The prototype model has
+more under the hood:
 
-[Prototyping docs](https://help.figma.com/hc/en-us/articles/360040314193-Guide-to-prototyping-in-Figma)
+- **Conditional logic** — `if/else` branches on a click, driven by
+  variable values. Combined with `Set variable`, this is enough to
+  fake real state machines (login flows, cart counts, multi-step
+  wizards) inside Figma.
+- **Scroll behavior** — sticky headers, parallax sections, horizontal
+  scrolling carousels, all configured per-frame in the Prototype tab.
+- **Drag interactions** — swipe-to-delete, drawer pulls, slider
+  controls.
+- **Component-level interactions** — wire interactions on the main
+  component so every instance inherits them (don't repeat yourself
+  per instance).
+
+[Guide to prototyping](https://help.figma.com/hc/en-us/articles/360040314193-Guide-to-prototyping-in-Figma)
+covers all of the above.
 
 ## 4. Dev Mode
 

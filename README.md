@@ -46,7 +46,8 @@ developer — both work.
 | 06 | [Components & instances](./06-components-and-instances.md) | A reusable Button component |
 | 07 | [Variants](./07-variants.md) | Button with `Size` and `State` axes |
 | 08 | [Variables](./08-variables.md) | A `--brand` color variable bound to your button |
-| 09 | [Next steps](./09-next-steps.md) | Where to go from here |
+| 09 | [Basic prototyping](./09-basic-prototyping.md) | Click-through navigation between two frames |
+| 10 | [Next steps](./10-next-steps.md) | Where to go from here |
 
 ## A note on UI specifics
 

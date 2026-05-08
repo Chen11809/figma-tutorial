@@ -41,9 +41,14 @@ align/distribute for ad-hoc cleanup or for things outside auto layout
       now share a Y position.
 - [ ] Click **Distribute horizontal spacing**. The horizontal gaps
       between them equalize.
-- [ ] Bonus: with all three still selected, click **Tidy up** (the
-      magic-wand icon). It does both alignment and distribution in one
-      step, and you can drag a slider to adjust the gap.
+- [ ] Bonus: **before** doing the explicit Align + Distribute steps
+      above (or after un-doing them), with the three frames still
+      messily placed, find **Tidy up** (the magic-wand icon) in the
+      right panel and click it. In one step it both aligns the
+      selection and equalizes the gaps. Note: the Tidy up button is
+      **greyed out** when there's nothing to tidy (i.e. your elements
+      are already aligned and evenly distributed) — to try it again,
+      manually nudge one of the frames first so they're misaligned.
 
 ## Try it — center a single object in its parent
 
