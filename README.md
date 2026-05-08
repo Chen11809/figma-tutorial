@@ -23,6 +23,18 @@ developer — both work.
 - A free Figma account.
 - ~60-90 minutes total.
 
+## Companion Figma file
+
+The author's working `tutorial.fig`, built alongside these chapters,
+lives here:
+
+<https://www.figma.com/design/dr8RbOJ0XLieLPyYK8odsE/tutorial?node-id=0-1>
+
+Use it as a "this is what mine looks like" reference if any chapter
+leaves you uncertain about a result. The tutorial is designed for you
+to build your own file from scratch — that's where the learning
+happens — so resist the urge to skip ahead by copying it.
+
 ## How to use this
 
 1. Read chapters in order. They build on each other.
